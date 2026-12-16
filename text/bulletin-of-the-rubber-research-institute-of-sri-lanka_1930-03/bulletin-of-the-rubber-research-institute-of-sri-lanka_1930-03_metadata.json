@@ -1,0 +1,151 @@
+{
+ "volume_id": "bulletin-of-the-rubber-research-institute-of-sri-lanka_1930-03",
+ "num_pages": 12,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1127,
+    1543
+   ],
+   "token_count": 351,
+   "num_chunks": 7,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1038,
+    1440
+   ],
+   "token_count": 118,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1118,
+    1536
+   ],
+   "token_count": 229,
+   "num_chunks": 2,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1038,
+    1440
+   ],
+   "token_count": 114,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1112,
+    1536
+   ],
+   "token_count": 464,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1038,
+    1440
+   ],
+   "token_count": 523,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1110,
+    1532
+   ],
+   "token_count": 537,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1038,
+    1440
+   ],
+   "token_count": 537,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1108,
+    1534
+   ],
+   "token_count": 544,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1038,
+    1440
+   ],
+   "token_count": 361,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 10,
+   "page_box": [
+    0,
+    0,
+    1093,
+    1530
+   ],
+   "token_count": 130,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 11,
+   "page_box": [
+    0,
+    0,
+    1038,
+    1440
+   ],
+   "token_count": 148,
+   "num_chunks": 1,
+   "num_images": 1
+  }
+ ]
+}

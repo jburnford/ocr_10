@@ -1,0 +1,55 @@
+{
+ "volume_id": "b22334269",
+ "num_pages": 4,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1259,
+    2131
+   ],
+   "token_count": 1288,
+   "num_chunks": 18,
+   "num_images": 0
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1331,
+    2179
+   ],
+   "token_count": 1307,
+   "num_chunks": 17,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1331,
+    2179
+   ],
+   "token_count": 908,
+   "num_chunks": 11,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1331,
+    2179
+   ],
+   "token_count": 111,
+   "num_chunks": 1,
+   "num_images": 1
+  }
+ ]
+}

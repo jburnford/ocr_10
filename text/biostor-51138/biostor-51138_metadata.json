@@ -1,0 +1,115 @@
+{
+ "volume_id": "biostor-51138",
+ "num_pages": 9,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1681
+   ],
+   "token_count": 735,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1666
+   ],
+   "token_count": 715,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1681
+   ],
+   "token_count": 834,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1666
+   ],
+   "token_count": 1433,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1681
+   ],
+   "token_count": 720,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1666
+   ],
+   "token_count": 759,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1681
+   ],
+   "token_count": 779,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1666
+   ],
+   "token_count": 723,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1681
+   ],
+   "token_count": 498,
+   "num_chunks": 5,
+   "num_images": 0
+  }
+ ]
+}

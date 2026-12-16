@@ -1,0 +1,151 @@
+{
+ "volume_id": "bulletin-of-the-rubber-research-institute-of-sri-lanka_1939-03_7-15_contents",
+ "num_pages": 12,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1150,
+    1548
+   ],
+   "token_count": 411,
+   "num_chunks": 6,
+   "num_images": 2
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1106,
+    1453
+   ],
+   "token_count": 29,
+   "num_chunks": 0,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1150,
+    1548
+   ],
+   "token_count": 1846,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1089,
+    1479
+   ],
+   "token_count": 1412,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1150,
+    1548
+   ],
+   "token_count": 1356,
+   "num_chunks": 9,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1089,
+    1479
+   ],
+   "token_count": 1588,
+   "num_chunks": 3,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1150,
+    1548
+   ],
+   "token_count": 1978,
+   "num_chunks": 9,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1089,
+    1479
+   ],
+   "token_count": 1348,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1150,
+    1548
+   ],
+   "token_count": 1519,
+   "num_chunks": 9,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1089,
+    1479
+   ],
+   "token_count": 676,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 10,
+   "page_box": [
+    0,
+    0,
+    1128,
+    1543
+   ],
+   "token_count": 124,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 11,
+   "page_box": [
+    0,
+    0,
+    1088,
+    1478
+   ],
+   "token_count": 153,
+   "num_chunks": 1,
+   "num_images": 1
+  }
+ ]
+}

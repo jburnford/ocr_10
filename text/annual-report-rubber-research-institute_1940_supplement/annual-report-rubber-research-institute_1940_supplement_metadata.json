@@ -1,0 +1,151 @@
+{
+ "volume_id": "annual-report-rubber-research-institute_1940_supplement",
+ "num_pages": 12,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1046,
+    1837
+   ],
+   "token_count": 352,
+   "num_chunks": 6,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1086,
+    1822
+   ],
+   "token_count": 29,
+   "num_chunks": 0,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1051,
+    1817
+   ],
+   "token_count": 796,
+   "num_chunks": 9,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1065,
+    1805
+   ],
+   "token_count": 782,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1049,
+    1815
+   ],
+   "token_count": 561,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1063,
+    1803
+   ],
+   "token_count": 1275,
+   "num_chunks": 24,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1049,
+    1813
+   ],
+   "token_count": 684,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1061,
+    1801
+   ],
+   "token_count": 724,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1055,
+    1811
+   ],
+   "token_count": 714,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1048,
+    1799
+   ],
+   "token_count": 437,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 10,
+   "page_box": [
+    0,
+    0,
+    1055,
+    1817
+   ],
+   "token_count": 29,
+   "num_chunks": 0,
+   "num_images": 0
+  },
+  {
+   "page_num": 11,
+   "page_box": [
+    0,
+    0,
+    1046,
+    1801
+   ],
+   "token_count": 29,
+   "num_chunks": 0,
+   "num_images": 0
+  }
+ ]
+}

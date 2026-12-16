@@ -1,0 +1,55 @@
+{
+ "volume_id": "CAT109916818467207426",
+ "num_pages": 4,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1683,
+    2730
+   ],
+   "token_count": 2371,
+   "num_chunks": 18,
+   "num_images": 0
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1609,
+    2703
+   ],
+   "token_count": 2456,
+   "num_chunks": 1,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1609,
+    2703
+   ],
+   "token_count": 2460,
+   "num_chunks": 1,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1596,
+    2703
+   ],
+   "token_count": 2081,
+   "num_chunks": 7,
+   "num_images": 0
+  }
+ ]
+}

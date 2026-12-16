@@ -1,0 +1,319 @@
+{
+ "volume_id": "bulletin-of-the-rubber-research-institute-of-sri-lanka_1930-04_7_1",
+ "num_pages": 26,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1150,
+    1581
+   ],
+   "token_count": 406,
+   "num_chunks": 8,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 129,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1127,
+    1577
+   ],
+   "token_count": 544,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 156,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1116,
+    1577
+   ],
+   "token_count": 605,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 765,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1114,
+    1577
+   ],
+   "token_count": 1739,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 1886,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1099,
+    1586
+   ],
+   "token_count": 818,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 839,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 10,
+   "page_box": [
+    0,
+    0,
+    1101,
+    1586
+   ],
+   "token_count": 843,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 11,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 4056,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 12,
+   "page_box": [
+    0,
+    0,
+    1101,
+    1586
+   ],
+   "token_count": 550,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 13,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 761,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 14,
+   "page_box": [
+    0,
+    0,
+    1103,
+    1583
+   ],
+   "token_count": 106,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 15,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 220,
+   "num_chunks": 3,
+   "num_images": 1
+  },
+  {
+   "page_num": 16,
+   "page_box": [
+    0,
+    0,
+    1106,
+    1579
+   ],
+   "token_count": 902,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 17,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 959,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 18,
+   "page_box": [
+    0,
+    0,
+    1108,
+    1577
+   ],
+   "token_count": 103,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 19,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 790,
+   "num_chunks": 16,
+   "num_images": 5
+  },
+  {
+   "page_num": 20,
+   "page_box": [
+    0,
+    0,
+    1110,
+    1577
+   ],
+   "token_count": 824,
+   "num_chunks": 12,
+   "num_images": 0
+  },
+  {
+   "page_num": 21,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 1532,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 22,
+   "page_box": [
+    0,
+    0,
+    1108,
+    1577
+   ],
+   "token_count": 1851,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 23,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 295,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 24,
+   "page_box": [
+    0,
+    0,
+    1106,
+    1568
+   ],
+   "token_count": 380,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 25,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1484
+   ],
+   "token_count": 170,
+   "num_chunks": 1,
+   "num_images": 1
+  }
+ ]
+}

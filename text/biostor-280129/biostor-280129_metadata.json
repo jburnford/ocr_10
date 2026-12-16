@@ -1,0 +1,19 @@
+{
+ "volume_id": "biostor-280129",
+ "num_pages": 1,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1098,
+    1912
+   ],
+   "token_count": 2047,
+   "num_chunks": 8,
+   "num_images": 0
+  }
+ ]
+}
