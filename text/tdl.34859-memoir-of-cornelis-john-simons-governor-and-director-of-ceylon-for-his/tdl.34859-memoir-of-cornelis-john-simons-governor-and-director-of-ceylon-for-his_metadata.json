@@ -1,0 +1,487 @@
+{
+ "volume_id": "tdl.34859-memoir-of-cornelis-john-simons-governor-and-director-of-ceylon-for-his",
+ "num_pages": 40,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1662
+   ],
+   "token_count": 576,
+   "num_chunks": 14,
+   "num_images": 0
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1788
+   ],
+   "token_count": 48,
+   "num_chunks": 1,
+   "num_images": 1
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1847
+   ],
+   "token_count": 634,
+   "num_chunks": 4,
+   "num_images": 1
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1802
+   ],
+   "token_count": 532,
+   "num_chunks": 3,
+   "num_images": 0
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1822
+   ],
+   "token_count": 693,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1838
+   ],
+   "token_count": 762,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1724
+   ],
+   "token_count": 797,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1778
+   ],
+   "token_count": 775,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1740
+   ],
+   "token_count": 786,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1738
+   ],
+   "token_count": 793,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 10,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1732
+   ],
+   "token_count": 919,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 11,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1792
+   ],
+   "token_count": 766,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 12,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1782
+   ],
+   "token_count": 823,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 13,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1790
+   ],
+   "token_count": 854,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 14,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1705
+   ],
+   "token_count": 726,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 15,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1745
+   ],
+   "token_count": 766,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 16,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1740
+   ],
+   "token_count": 826,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 17,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1729
+   ],
+   "token_count": 836,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 18,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1754
+   ],
+   "token_count": 758,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 19,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1736
+   ],
+   "token_count": 771,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 20,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1770
+   ],
+   "token_count": 807,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 21,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1742
+   ],
+   "token_count": 826,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 22,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1783
+   ],
+   "token_count": 873,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 23,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1742
+   ],
+   "token_count": 841,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 24,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1762
+   ],
+   "token_count": 835,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 25,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1704
+   ],
+   "token_count": 815,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 26,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1733
+   ],
+   "token_count": 791,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 27,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1760
+   ],
+   "token_count": 841,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 28,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1704
+   ],
+   "token_count": 828,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 29,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1754
+   ],
+   "token_count": 942,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 30,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1729
+   ],
+   "token_count": 853,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 31,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1742
+   ],
+   "token_count": 837,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 32,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1734
+   ],
+   "token_count": 894,
+   "num_chunks": 9,
+   "num_images": 0
+  },
+  {
+   "page_num": 33,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1761
+   ],
+   "token_count": 1480,
+   "num_chunks": 16,
+   "num_images": 0
+  },
+  {
+   "page_num": 34,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1838
+   ],
+   "token_count": 1431,
+   "num_chunks": 13,
+   "num_images": 0
+  },
+  {
+   "page_num": 35,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1767
+   ],
+   "token_count": 1511,
+   "num_chunks": 17,
+   "num_images": 0
+  },
+  {
+   "page_num": 36,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1788
+   ],
+   "token_count": 1944,
+   "num_chunks": 3,
+   "num_images": 0
+  },
+  {
+   "page_num": 37,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1714
+   ],
+   "token_count": 3084,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 38,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1796
+   ],
+   "token_count": 2391,
+   "num_chunks": 3,
+   "num_images": 0
+  },
+  {
+   "page_num": 39,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1781
+   ],
+   "token_count": 1232,
+   "num_chunks": 3,
+   "num_images": 0
+  }
+ ]
+}

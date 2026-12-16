@@ -1,0 +1,19 @@
+{
+ "volume_id": "TNLC-DB-1925-24-6-QH25_1925-08-25",
+ "num_pages": 1,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    3978,
+    5760
+   ],
+   "token_count": 1524,
+   "num_chunks": 26,
+   "num_images": 0
+  }
+ ]
+}
