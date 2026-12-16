@@ -1,0 +1,31 @@
+{
+ "volume_id": "paper-doi-10_1038_075209a0",
+ "num_pages": 2,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1437,
+    2004
+   ],
+   "token_count": 2460,
+   "num_chunks": 19,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1437,
+    2004
+   ],
+   "token_count": 2644,
+   "num_chunks": 22,
+   "num_images": 0
+  }
+ ]
+}

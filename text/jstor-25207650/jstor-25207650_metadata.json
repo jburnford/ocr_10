@@ -1,0 +1,127 @@
+{
+ "volume_id": "jstor-25207650",
+ "num_pages": 10,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1632,
+    2112
+   ],
+   "token_count": 611,
+   "num_chunks": 7,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 865,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 1190,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 1542,
+   "num_chunks": 9,
+   "num_images": 0
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 1270,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 689,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 633,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 611,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 711,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 486,
+   "num_chunks": 4,
+   "num_images": 0
+  }
+ ]
+}

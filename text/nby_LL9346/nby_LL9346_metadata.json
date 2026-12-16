@@ -1,0 +1,31 @@
+{
+ "volume_id": "nby_LL9346",
+ "num_pages": 2,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1586,
+    1024
+   ],
+   "token_count": 280,
+   "num_chunks": 2,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1592,
+    1024
+   ],
+   "token_count": 902,
+   "num_chunks": 18,
+   "num_images": 2
+  }
+ ]
+}

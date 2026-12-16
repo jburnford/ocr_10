@@ -1,0 +1,223 @@
+{
+ "volume_id": "pub_usgov-bmines-information-circular_6715",
+ "num_pages": 18,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1380,
+    2048
+   ],
+   "token_count": 695,
+   "num_chunks": 12,
+   "num_images": 2
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1407,
+    2051
+   ],
+   "token_count": 1183,
+   "num_chunks": 19,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1404,
+    2054
+   ],
+   "token_count": 1334,
+   "num_chunks": 21,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1412,
+    2059
+   ],
+   "token_count": 1218,
+   "num_chunks": 13,
+   "num_images": 0
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1423,
+    2054
+   ],
+   "token_count": 1518,
+   "num_chunks": 21,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1409,
+    2062
+   ],
+   "token_count": 1408,
+   "num_chunks": 17,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1441,
+    2056
+   ],
+   "token_count": 1282,
+   "num_chunks": 18,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1423,
+    2059
+   ],
+   "token_count": 1140,
+   "num_chunks": 19,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1409,
+    2054
+   ],
+   "token_count": 1223,
+   "num_chunks": 21,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1415,
+    2059
+   ],
+   "token_count": 1116,
+   "num_chunks": 17,
+   "num_images": 0
+  },
+  {
+   "page_num": 10,
+   "page_box": [
+    0,
+    0,
+    1420,
+    2056
+   ],
+   "token_count": 1120,
+   "num_chunks": 16,
+   "num_images": 0
+  },
+  {
+   "page_num": 11,
+   "page_box": [
+    0,
+    0,
+    1425,
+    2059
+   ],
+   "token_count": 1247,
+   "num_chunks": 18,
+   "num_images": 0
+  },
+  {
+   "page_num": 12,
+   "page_box": [
+    0,
+    0,
+    1417,
+    2056
+   ],
+   "token_count": 1243,
+   "num_chunks": 17,
+   "num_images": 0
+  },
+  {
+   "page_num": 13,
+   "page_box": [
+    0,
+    0,
+    1431,
+    2056
+   ],
+   "token_count": 1258,
+   "num_chunks": 17,
+   "num_images": 0
+  },
+  {
+   "page_num": 14,
+   "page_box": [
+    0,
+    0,
+    1428,
+    2056
+   ],
+   "token_count": 999,
+   "num_chunks": 11,
+   "num_images": 0
+  },
+  {
+   "page_num": 15,
+   "page_box": [
+    0,
+    0,
+    1423,
+    2056
+   ],
+   "token_count": 1307,
+   "num_chunks": 18,
+   "num_images": 0
+  },
+  {
+   "page_num": 16,
+   "page_box": [
+    0,
+    0,
+    1428,
+    2056
+   ],
+   "token_count": 1533,
+   "num_chunks": 18,
+   "num_images": 0
+  },
+  {
+   "page_num": 17,
+   "page_box": [
+    0,
+    0,
+    1428,
+    2059
+   ],
+   "token_count": 1365,
+   "num_chunks": 14,
+   "num_images": 0
+  }
+ ]
+}

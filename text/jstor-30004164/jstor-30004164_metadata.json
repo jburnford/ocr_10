@@ -1,0 +1,31 @@
+{
+ "volume_id": "jstor-30004164",
+ "num_pages": 2,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1632,
+    2112
+   ],
+   "token_count": 611,
+   "num_chunks": 7,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1408,
+    2080
+   ],
+   "token_count": 2756,
+   "num_chunks": 26,
+   "num_images": 0
+  }
+ ]
+}

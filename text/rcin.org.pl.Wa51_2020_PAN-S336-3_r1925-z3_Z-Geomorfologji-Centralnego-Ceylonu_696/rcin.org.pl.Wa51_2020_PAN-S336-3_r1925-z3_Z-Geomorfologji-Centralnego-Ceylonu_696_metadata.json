@@ -1,0 +1,439 @@
+{
+ "volume_id": "rcin.org.pl.Wa51_2020_PAN-S336-3_r1925-z3_Z-Geomorfologji-Centralnego-Ceylonu_696",
+ "num_pages": 36,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1121,
+    1652
+   ],
+   "token_count": 526,
+   "num_chunks": 9,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1124,
+    1649
+   ],
+   "token_count": 54,
+   "num_chunks": 1,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1122,
+    1649
+   ],
+   "token_count": 261,
+   "num_chunks": 5,
+   "num_images": 1
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1182,
+    1657
+   ],
+   "token_count": 388,
+   "num_chunks": 6,
+   "num_images": 1
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1083,
+    1654
+   ],
+   "token_count": 552,
+   "num_chunks": 9,
+   "num_images": 2
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1102,
+    1648
+   ],
+   "token_count": 509,
+   "num_chunks": 8,
+   "num_images": 1
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1095,
+    1650
+   ],
+   "token_count": 660,
+   "num_chunks": 3,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1101,
+    1640
+   ],
+   "token_count": 916,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1077,
+    1650
+   ],
+   "token_count": 525,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1060,
+    1627
+   ],
+   "token_count": 113,
+   "num_chunks": 2,
+   "num_images": 0
+  },
+  {
+   "page_num": 10,
+   "page_box": [
+    0,
+    0,
+    1054,
+    1632
+   ],
+   "token_count": 637,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 11,
+   "page_box": [
+    0,
+    0,
+    1065,
+    1631
+   ],
+   "token_count": 832,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 12,
+   "page_box": [
+    0,
+    0,
+    1050,
+    1630
+   ],
+   "token_count": 808,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 13,
+   "page_box": [
+    0,
+    0,
+    1063,
+    1630
+   ],
+   "token_count": 790,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 14,
+   "page_box": [
+    0,
+    0,
+    1055,
+    1632
+   ],
+   "token_count": 852,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 15,
+   "page_box": [
+    0,
+    0,
+    1065,
+    1631
+   ],
+   "token_count": 810,
+   "num_chunks": 9,
+   "num_images": 0
+  },
+  {
+   "page_num": 16,
+   "page_box": [
+    0,
+    0,
+    1053,
+    1631
+   ],
+   "token_count": 728,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 17,
+   "page_box": [
+    0,
+    0,
+    1050,
+    1627
+   ],
+   "token_count": 886,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 18,
+   "page_box": [
+    0,
+    0,
+    1627,
+    1041
+   ],
+   "token_count": 626,
+   "num_chunks": 5,
+   "num_images": 1
+  },
+  {
+   "page_num": 19,
+   "page_box": [
+    0,
+    0,
+    1064,
+    1633
+   ],
+   "token_count": 753,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 20,
+   "page_box": [
+    0,
+    0,
+    1054,
+    1640
+   ],
+   "token_count": 846,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 21,
+   "page_box": [
+    0,
+    0,
+    1061,
+    1631
+   ],
+   "token_count": 802,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 22,
+   "page_box": [
+    0,
+    0,
+    1039,
+    1631
+   ],
+   "token_count": 776,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 23,
+   "page_box": [
+    0,
+    0,
+    1070,
+    1640
+   ],
+   "token_count": 739,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 24,
+   "page_box": [
+    0,
+    0,
+    1062,
+    1647
+   ],
+   "token_count": 760,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 25,
+   "page_box": [
+    0,
+    0,
+    1079,
+    1646
+   ],
+   "token_count": 736,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 26,
+   "page_box": [
+    0,
+    0,
+    1040,
+    1633
+   ],
+   "token_count": 794,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 27,
+   "page_box": [
+    0,
+    0,
+    1063,
+    1636
+   ],
+   "token_count": 744,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 28,
+   "page_box": [
+    0,
+    0,
+    1048,
+    1637
+   ],
+   "token_count": 778,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 29,
+   "page_box": [
+    0,
+    0,
+    1048,
+    1634
+   ],
+   "token_count": 776,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 30,
+   "page_box": [
+    0,
+    0,
+    1071,
+    1631
+   ],
+   "token_count": 734,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 31,
+   "page_box": [
+    0,
+    0,
+    1058,
+    1622
+   ],
+   "token_count": 882,
+   "num_chunks": 12,
+   "num_images": 0
+  },
+  {
+   "page_num": 32,
+   "page_box": [
+    0,
+    0,
+    1069,
+    1632
+   ],
+   "token_count": 728,
+   "num_chunks": 11,
+   "num_images": 1
+  },
+  {
+   "page_num": 33,
+   "page_box": [
+    0,
+    0,
+    1056,
+    1607
+   ],
+   "token_count": 230,
+   "num_chunks": 3,
+   "num_images": 1
+  },
+  {
+   "page_num": 34,
+   "page_box": [
+    0,
+    0,
+    1055,
+    1607
+   ],
+   "token_count": 54,
+   "num_chunks": 1,
+   "num_images": 0
+  },
+  {
+   "page_num": 35,
+   "page_box": [
+    0,
+    0,
+    1115,
+    1653
+   ],
+   "token_count": 88,
+   "num_chunks": 2,
+   "num_images": 0
+  }
+ ]
+}

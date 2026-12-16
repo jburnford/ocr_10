@@ -1,0 +1,451 @@
+{
+ "volume_id": "note-on-the-results-of-diet-surveys-in-india-burma-and-ceylon",
+ "num_pages": 37,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 448,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1079,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 976,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1074,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1246,
+    1920
+   ],
+   "token_count": 1108,
+   "num_chunks": 10,
+   "num_images": 0
+  },
+  {
+   "page_num": 5,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1215,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 6,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1515,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 7,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1364,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 8,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1561,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 9,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1627,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 10,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1699,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 11,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1585,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 12,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1679,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 13,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1685,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 14,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1650,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 15,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1705,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 16,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1614,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 17,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1565,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 18,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1567,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 19,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1722,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 20,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1644,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 21,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1830,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 22,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1741,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 23,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1549,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 24,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1580,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 25,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1711,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 26,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1524,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 27,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1673,
+   "num_chunks": 8,
+   "num_images": 0
+  },
+  {
+   "page_num": 28,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1911,
+   "num_chunks": 9,
+   "num_images": 0
+  },
+  {
+   "page_num": 29,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1858,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 30,
+   "page_box": [
+    0,
+    0,
+    1246,
+    1920
+   ],
+   "token_count": 1593,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 31,
+   "page_box": [
+    0,
+    0,
+    1246,
+    1921
+   ],
+   "token_count": 1660,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 32,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1867,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 33,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1542,
+   "num_chunks": 5,
+   "num_images": 0
+  },
+  {
+   "page_num": 34,
+   "page_box": [
+    0,
+    0,
+    1248,
+    1920
+   ],
+   "token_count": 1708,
+   "num_chunks": 6,
+   "num_images": 0
+  },
+  {
+   "page_num": 35,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 1480,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 36,
+   "page_box": [
+    0,
+    0,
+    1247,
+    1920
+   ],
+   "token_count": 952,
+   "num_chunks": 4,
+   "num_images": 0
+  }
+ ]
+}

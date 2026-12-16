@@ -1,0 +1,43 @@
+{
+ "volume_id": "keralalegislativeassembly.proceedings.1000157",
+ "num_pages": 3,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1588,
+    2246
+   ],
+   "token_count": 1706,
+   "num_chunks": 29,
+   "num_images": 0
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1588,
+    2246
+   ],
+   "token_count": 1654,
+   "num_chunks": 22,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1588,
+    2246
+   ],
+   "token_count": 1547,
+   "num_chunks": 11,
+   "num_images": 0
+  }
+ ]
+}

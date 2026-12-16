@@ -1,0 +1,67 @@
+{
+ "volume_id": "jstor-25207652",
+ "num_pages": 5,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1632,
+    2112
+   ],
+   "token_count": 611,
+   "num_chunks": 7,
+   "num_images": 1
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 906,
+   "num_chunks": 3,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 1400,
+   "num_chunks": 4,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 1296,
+   "num_chunks": 3,
+   "num_images": 0
+  },
+  {
+   "page_num": 4,
+   "page_box": [
+    0,
+    0,
+    1024,
+    1707
+   ],
+   "token_count": 1062,
+   "num_chunks": 3,
+   "num_images": 0
+  }
+ ]
+}

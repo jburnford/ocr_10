@@ -1,0 +1,55 @@
+{
+ "volume_id": "paper-doi-10_1038_014375a0",
+ "num_pages": 4,
+ "pieces": 1,
+ "pages": [
+  {
+   "page_num": 0,
+   "page_box": [
+    0,
+    0,
+    1406,
+    2026
+   ],
+   "token_count": 2181,
+   "num_chunks": 11,
+   "num_images": 0
+  },
+  {
+   "page_num": 1,
+   "page_box": [
+    0,
+    0,
+    1406,
+    2026
+   ],
+   "token_count": 2157,
+   "num_chunks": 7,
+   "num_images": 0
+  },
+  {
+   "page_num": 2,
+   "page_box": [
+    0,
+    0,
+    1406,
+    2026
+   ],
+   "token_count": 2476,
+   "num_chunks": 14,
+   "num_images": 0
+  },
+  {
+   "page_num": 3,
+   "page_box": [
+    0,
+    0,
+    1406,
+    2026
+   ],
+   "token_count": 2421,
+   "num_chunks": 15,
+   "num_images": 0
+  }
+ ]
+}
